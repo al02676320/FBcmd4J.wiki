@@ -41,7 +41,7 @@ Métodos
 
 ### Guías
 Clonar el repositorio
-git clone https://github.com/DavidServn/fbcmd4j.git
+git clone https://github.com/al02676320/FBcmd4J.wiki.git
 
 * Importar a Eclipse
 * 	Dar clic en File -> Import -> Existing Projects into Workspace.
